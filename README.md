@@ -1,8 +1,8 @@
 # OCR confidence challenge | OCR 高置信错字挑战
 
-Download and open `index.html` in your browser. Choose the original word, reveal the frozen synthetic source truth, and optionally show the whole scan. No install, uploads, login or tracking.
+Open [index.html](./index.html) on GitHub, click **Download raw file** (download-arrow button), and open the saved HTML in your desktop browser. Choose the original word, reveal the frozen synthetic source truth, and optionally show the whole scan. No install, uploads, login or tracking.
 
-下载后双击 `index.html`。选择原文、揭晓合成原图的预定义答案，或查看整图。无需安装、上传、注册或追踪。
+打开 [index.html 文件页](./index.html)，点击 **Download raw file（下载原始文件）**，下载后双击 HTML。选择原文、揭晓合成原图的预定义答案，或查看整图。无需安装、上传、注册或追踪。
 
 One original synthetic image and one actual Tesseract 5.5.0 English result. The engine misread `0O0` as `000` with score 95.471275/100. This single case is not an OCR accuracy benchmark or human study; the page does not run OCR or provide production review. Real browser and mobile usability still require testing.
 
